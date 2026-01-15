@@ -1,0 +1,7 @@
+{
+  "name": "Copy of HerpScope",
+  "description": "The ultimate field companion for herping and arachnid catching. Identify species instantly, research habitats, and learn safe handling techniques using AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
